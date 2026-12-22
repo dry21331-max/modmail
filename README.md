@@ -1,79 +1,86 @@
 
-# ModMail Privacy Policy
+# ModMail — To throw a Sword at an Egg [BETA]
 
-**Effective Date:** December 22, 2026
+A private Discord ModMail system designed exclusively for the official Discord server of **To throw a Sword at an Egg [BETA]**, a Roblox game.
 
-This Privacy Policy explains how ModMail ("the Bot") collects, uses, stores, and protects information when used exclusively on the Discord server **To throw a Sword at an Egg [BETA]** (Server ID: 1555091280672067626).
+## About
 
-The Bot is operated by the server's administration team ("we", "us", or "our").
+This ModMail bot allows members to contact the server's staff team privately through Discord Direct Messages.
 
-## 1. Information We Collect
+It is designed to provide a simple and organized support system for player assistance, bug reports, moderation inquiries, appeals, and other server-related requests.
 
-When you interact with the Bot, we may collect and process the following information:
+The bot is intended for use only within the official Discord server.
 
-- **Discord User IDs and usernames:** To identify users and manage support requests.
-- **Server information:** Including the Discord server ID, channel IDs, role IDs, and configuration settings.
-- **Messages and attachments:** Messages sent to the Bot through ModMail, including text, images, files, and other attachments, may be stored in ticket logs.
-- **Support ticket information:** Ticket history, timestamps, staff replies, ticket status, and relevant information provided by users.
-- **Moderation information:** If applicable, moderation actions, reasons, and timestamps related to support or moderation requests.
+## Discord Server
 
-We do not request Discord passwords, authentication tokens, or other login credentials.
+- **Server Name:** To throw a Sword at an Egg [BETA]
+- **Server ID:** `1555091280672067626`
+- **Platform:** Discord
+- **Game Platform:** Roblox
 
-## 2. How We Use Information
+## Features
 
-Information collected by the Bot is used solely to:
+- Private support tickets through Discord DMs
+- Communication between users and server staff
+- Organized ticket management
+- Ticket logging and archiving
+- Support for player reports and bug reports
+- Moderation and appeal inquiries
+- Staff-only ticket access, subject to server configuration
 
-- Provide support and communication between users and server staff.
-- Manage and archive ModMail tickets.
-- Investigate reports, appeals, and other support requests.
-- Maintain the security and proper operation of the Bot.
-- Prevent abuse of the support system.
+Features may vary depending on the bot's configuration and enabled plugins.
 
-We do not use collected information for advertising or sell it to third parties.
+## Installation
 
-## 3. Data Storage and Sharing
+This project is based on [ModMail](https://github.com/modmail-dev/Modmail).
 
-Information may be stored in the Bot's database and hosting environment.
+For installation instructions, setup requirements, and configuration, please refer to the official ModMail documentation:
 
-Access to ticket information is restricted to authorized server staff and administrators who need it to handle support requests.
+https://docs.modmail.dev/
 
-We do not sell, rent, or share personal information with advertisers or data brokers.
+## Configuration
 
-Discord processes information in accordance with its own Privacy Policy:
-https://discord.com/privacy
+The bot is configured for the official Discord server of **To throw a Sword at an Egg [BETA]**.
 
-## 4. Data Retention
+Server-specific settings, credentials, and configuration files should remain private.
 
-Ticket information may be retained for as long as necessary to provide support, maintain records, resolve disputes, or protect the server.
+**Never publish your Discord bot token, database credentials, or other sensitive information in a public repository.**
 
-Data may be deleted when it is no longer needed, subject to technical limitations and applicable requirements.
+## Privacy & Legal
 
-## 5. Data Deletion Requests
+This bot processes information necessary to provide its support functionality, including Discord user IDs, ticket messages, and support-related data.
 
-Users may request the deletion of their personal information or support ticket data by contacting the server administration team through the official Discord server.
+Please review the following documents:
 
-We will review requests and delete information where appropriate and technically possible, subject to legitimate recordkeeping or legal requirements.
+- [Privacy Policy](PRIVACY_POLICY.md)
+- [Terms of Service](TERMS_OF_SERVICE.md)
 
-## 6. Children's Privacy
+By using the bot, users are expected to comply with the applicable Terms of Service.
 
-The Bot is subject to Discord's minimum age requirements and applicable laws.
+## Usage Restrictions
 
-We do not knowingly collect information from individuals who are not permitted to use Discord under the applicable age requirements.
+This ModMail instance is intended exclusively for the Discord server:
 
-## 7. Security
+**To throw a Sword at an Egg [BETA]**  
+Server ID: `1555091280672067626`
 
-We take reasonable measures to protect stored information from unauthorized access, disclosure, alteration, or destruction.
+It is not intended to be distributed or used as a public support bot for other Discord servers.
 
-However, no system can guarantee absolute security.
+## Credits
 
-## 8. Changes to This Policy
+This project is based on the open-source ModMail project:
 
-We may update this Privacy Policy when necessary. Updates will be published on the official Discord server.
+- Original Repository: https://github.com/modmail-dev/Modmail
+- Documentation: https://docs.modmail.dev/
 
-## 9. Contact
+All original project credits and licenses belong to their respective authors.
 
-For privacy-related questions or data deletion requests, please contact the administration team of:
+## Disclaimer
 
-**To throw a Sword at an Egg [BETA]**
+This project is not affiliated with, endorsed by, or officially connected to Discord or Roblox.
 
-Discord Server ID: 1555091280672067626
+Discord and Roblox are trademarks of their respective owners.
+
+---
+
+**Made for the community of To throw a Sword at an Egg [BETA].**
